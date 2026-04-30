@@ -48,7 +48,7 @@
     "@dons-docs/aiken-vodka": "file:./packages/aiken-vodka",
     "@tabler/icons-react": "^3.34.0",
     "@types/react-syntax-highlighter": "^15.5.13",
-    "next": "^16.0.7",
+    "next": "16.0.10",
     "prism-react-renderer": "^2.4.1",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
